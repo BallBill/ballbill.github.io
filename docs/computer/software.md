@@ -1,4 +1,3 @@
-- [docker-mailserver](https://docker-mailserver.github.io/docker-mailserver/edge)
 - [EarTrumpet](https://eartrumpet.app)
 - [Free and OpenSource Photo Libraries](https://meichthys.github.io/foss_photo_libraries)
 - [G-Helper](https://seerge.github.io/g-helper)

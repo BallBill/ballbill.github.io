@@ -16,7 +16,9 @@
 ## HomeKit
 
 - [Configurador MEPLHAA](https://haaconfig.github.io/meplhaa-configurator)
-- [HAA - Home Accessory Architect](https://github.com/RavenSystem/esp-homekit-devices) / [converter-to-merlin](https://converter-to-merlin.netlify.app)
+- [converter-to-merlin](https://converter-to-merlin.netlify.app)
+- [HAA - Home Accessory Architect](https://github.com/RavenSystem/esp-homekit-devices)
+- [HAA Json Configurator](https://glumb.github.io/haa-configurator)
 - [Homebridge](https://homebridge.io)
 
 ## Other

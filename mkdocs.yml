@@ -87,6 +87,7 @@ nav:
     - China: travel/china.md
   - OTHER:
     - other/index.md
+    - Home: other/home.md
     - Manufacturing: other/manufacturing.md
     - Japan: other/japan.md
     - Qr Code: other/qrcode.md
